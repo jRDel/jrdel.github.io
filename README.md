@@ -1,4 +1,4 @@
-# Tidy Box site
+# Jakob Delossantos games site
 
 Privacy policy and support pages for Pack the Truck, served with GitHub Pages.
 
