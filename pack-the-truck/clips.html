@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pack the Truck clip uploader</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<h1>Pack the Truck clip uploader</h1>
+<p class="meta">Terms and privacy · Effective date: December 18, 2026</p>
+
+<p>The Pack the Truck clip uploader is a small tool made by Jakob Delossantos, the developer of Pack the Truck. It records short gameplay clips of the game and uploads them to the game's own YouTube channel. It isn't a public service: nobody else signs in to it, and it doesn't post to anyone else's channel.</p>
+
+<h2>The short version</h2>
+<div class="card"><ul>
+<li>The tool uses YouTube API Services to upload videos to the Pack the Truck YouTube channel.</li>
+<li>It only uploads. It doesn't read, keep or share any YouTube or Google account data.</li>
+<li>Access can be revoked at any time from your Google Account permissions page.</li>
+</ul></div>
+
+<h2>How it works</h2>
+<p>A few times a week, an automated job plays the game, records a gameplay clip of 15 to 25 seconds, adds a caption and an end card, and uploads it as a YouTube Short to the Pack the Truck channel. Every clip is recorded from the game itself. The tool doesn't use other people's videos, music or content.</p>
+
+<h2>YouTube API Services</h2>
+<p>The clip uploader uses YouTube API Services. By using the clip uploader, you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of information is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>What data the tool uses</h2>
+<ul>
+<li><strong>Access it asks for:</strong> permission to upload videos to the signed-in YouTube channel (the <code>youtube.upload</code> scope). It asks for nothing else.</li>
+<li><strong>What it sends to YouTube:</strong> the video file and its title, description, tags, category and privacy setting.</li>
+<li><strong>What it reads:</strong> nothing beyond the upload's own reply (the new video's ID), which it uses only to confirm that the upload worked.</li>
+<li><strong>What it stores:</strong> a sign-in token for the Pack the Truck channel, kept as an encrypted secret in the developer's GitHub account so the scheduled job can upload. It stores no viewer data, comments, channel analytics or other account information.</li>
+<li><strong>What it shares:</strong> nothing. No data is sold, shared with or shown to anyone else.</li>
+<li><strong>Cookies:</strong> the tool doesn't use cookies or put any information on anyone's device.</li>
+</ul>
+
+<h2>Revoking access</h2>
+<p>You can remove the clip uploader's access to a YouTube channel at any time from your Google Account's <a href="https://security.google.com/settings/security/permissions">third-party access page</a>. Once access is removed, the tool can't upload anything more. To ask for the stored token to be deleted, email the address below and we will delete it.</p>
+
+<h2>Changes</h2>
+<p>If this page changes, the effective date above will change too.</p>
+
+<h2>Contact</h2>
+<p>Questions about the clip uploader: <a href="mailto:pack.the.truck.game@gmail.com">pack.the.truck.game@gmail.com</a>.</p>
+
+<footer>Pack the Truck · <a href="./">Support</a> · <a href="privacy.html">Privacy policy</a></footer>
+</main>
+</body>
+</html>
